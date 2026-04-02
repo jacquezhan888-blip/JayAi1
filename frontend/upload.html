@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上传文档 - AI知识库问答系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>🤖 AI知识库问答系统</h1>
+            <nav class="nav-links">
+                <a href="index.html">📚 知识库</a>
+                <a href="upload.html">📤 上传文档</a>
+                <a href="chat.html">💬 智能问答</a>
+            </nav>
+        </header>
+
+        <!-- 提示消息容器 -->
+        <div id="alerts-container"></div>
+
+        <!-- 上传表单 -->
+        <div class="card">
+            <h2>📤 上传文档</h2>
+            <form id="upload-form">
+                <div class="form-group">
+                    <label>选择文件</label>
+                    <div class="file-upload">
+                        <input type="file" id="file-input" accept=".pdf,.doc,.docx,.txt">
+                        <div class="file-upload-icon">📄</div>
+                        <div class="file-upload-text">点击或拖拽文件到此处</div>
+                        <div style="margin-top:10px;font-size:12px;color:#999;">支持 PDF, Word, TXT (最大50MB)</div>
+                    </div>
+                    <div id="file-info" style="margin-top:10px;">
+                        <div><strong>文件名:</strong> <span id="file-name">-</span></div>
+                        <div><strong>大小:</strong> <span id="file-size">-</span></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="title">文档标题 *</label>
+                    <input type="text" id="title" placeholder="请输入文档标题" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">文档描述（可选）</label>
+                    <textarea id="description" placeholder="请输入文档描述，方便后续识别"></textarea>
+                </div>
+
+                <button type="submit" id="upload-btn" class="btn btn-primary">📤 上传文档</button>
+            </form>
+        </div>
+
+        <!-- 说明 -->
+        <div class="card">
+            <h2>📖 使用说明</h2>
+            <div style="color:#666;line-height:1.8;">
+                <p>1. 支持的文件格式：PDF、Word（.doc/.docx）、TXT</p>
+                <p>2. 文件大小限制：最大50MB</p>
+                <p>3. 上传后系统会自动处理文档，进行分块和向量化</p>
+                <p>4. 处理完成后即可在智能问答中使用</p>
+                <p>5. 处理时间取决于文档大小，通常需要几秒到几分钟</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

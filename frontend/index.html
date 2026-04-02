@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI知识库问答系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>🤖 AI知识库问答系统</h1>
+            <nav class="nav-links">
+                <a href="index.html">📚 知识库</a>
+                <a href="upload.html">📤 上传文档</a>
+                <a href="chat.html">💬 智能问答</a>
+            </nav>
+        </header>
+
+        <!-- 提示消息容器 -->
+        <div id="alerts-container"></div>
+
+        <!-- 统计信息 -->
+        <div class="card">
+            <div id="stats">📊 加载中...</div>
+        </div>
+
+        <!-- 文档列表 -->
+        <div class="card">
+            <h2>📚 知识库文档</h2>
+            <div id="document-list" class="document-list">
+                <p style="text-align:center;color:#999;padding:40px;">加载中...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

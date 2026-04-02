@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能问答 - AI知识库问答系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>🤖 AI知识库问答系统</h1>
+            <nav class="nav-links">
+                <a href="index.html">📚 知识库</a>
+                <a href="upload.html">📤 上传文档</a>
+                <a href="chat.html">💬 智能问答</a>
+            </nav>
+        </header>
+
+        <!-- 提示消息容器 -->
+        <div id="alerts-container"></div>
+
+        <!-- 聊天界面 -->
+        <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+                <h2>💬 智能问答</h2>
+                <button class="btn btn-secondary" onclick="chat.clearHistory()">🗑️ 清空对话</button>
+            </div>
+
+            <div class="chat-container">
+                <!-- 消息显示区 -->
+                <div id="chat-messages" class="chat-messages">
+                    <div style="text-align:center;color:#999;padding:20px;">
+                        <p style="font-size:16px;margin-bottom:10px;">👋 你好！我是AI助手</p>
+                        <p>请先上传文档到知识库，然后就可以开始提问了</p>
+                    </div>
+                </div>
+
+                <!-- 输入区 -->
+                <div class="chat-input-container">
+                    <textarea
+                        id="chat-input"
+                        class="chat-input"
+                        placeholder="请输入您的问题..."
+                        rows="3"
+                    ></textarea>
+                    <button id="send-btn" class="btn btn-primary">📤 发送</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 提示 -->
+        <div class="card">
+            <h2>💡 使用提示</h2>
+            <div style="color:#666;line-height:1.8;">
+                <p>• 提问要具体明确，这样能得到更准确的答案</p>
+                <p>• 可以追问相关问题，系统会参考上下文</p>
+                <p>• 每次回答都会显示参考的文档来源</p>
+                <p>• 如果答案不准确，可以尝试换一种方式提问</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
